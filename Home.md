@@ -2,13 +2,13 @@ Welcome to the ESP32mPython wiki!
 
 
 Install esptool 
-- pip3 install esptool
+$pip3 install esptool
 install thonny
-- sudo pip3 install thonny
+$sudo pip3 install thonny
 install tk
--sudo apt install python3-tk
+$sudo apt install python3-tk
 type thonny on terminal
--thonny
+$thonny
 Download micropython firmware for esp32 from : https://micropython.org/download/esp32/
 Thonny UI: Tools>Options...>Interpreter>Select Micropython(ESP32)
 press and hold the onboard boot button until download start
